@@ -2,6 +2,12 @@
 
 Electronics and Communication Engineering
 
+## Quantum computing
+
+### [5-bit quantum ALU](https://github.com/rohith-kumar-1819/quantum-5bit-alu) · Qiskit
+
+A 33-qubit circuit selects among 15 arithmetic, logic, shift and comparison operations. Explore the circuit diagrams with the included generator or run the basis-state verifier across 30,720 input combinations.
+
 ## VLSI and embedded systems
 
 ### [Synchronous FIFO](https://github.com/rohith-kumar-1819/rtl-sync-fifo) · SystemVerilog
