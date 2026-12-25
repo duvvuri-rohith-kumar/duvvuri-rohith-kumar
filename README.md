@@ -1,27 +1,28 @@
 # Duvvuri Rohith Kumar
 
-Electronics and Communication Engineering
+**Electronics and Communication Engineering** · [LinkedIn](https://www.linkedin.com/in/duvvuri-rohith-kumar-a187b03a9/)
 
-## Quantum computing
+I build digital circuits in Verilog and SystemVerilog and use simulation to check how they behave at their limits. My projects also explore quantum arithmetic, embedded systems and digital communications.
 
-### [5-bit quantum ALU](https://github.com/rohith-kumar-1819/quantum-5bit-alu) · Qiskit
+## Featured work
 
-A 33-qubit circuit selects among 15 arithmetic, logic, shift and comparison operations. Explore the circuit diagrams with the included generator or run the basis-state verifier across 30,720 input combinations.
+### [Synchronous FIFO](https://github.com/rohith-kumar-1819/rtl-sync-fifo) · SystemVerilog, Vivado, Artix-7
 
-## VLSI and embedded systems
+How do you fix a timing violation without adding a clock cycle? I registered the FIFO flags using the next occupancy count and moved the output registers into FPGA I/O blocks. The revised design matched the original simulation across **1,070 cycles**. In a standalone **100 MHz** benchmark, all 145 endpoints passed setup and hold checks after routing.
 
-### [Synchronous FIFO](https://github.com/rohith-kumar-1819/rtl-sync-fifo) · SystemVerilog
+[RTL schematic](https://github.com/rohith-kumar-1819/rtl-sync-fifo/blob/main/results/rtl.pdf) · [Full-queue waveform](https://github.com/rohith-kumar-1819/rtl-sync-fifo/blob/main/results/full.png) · [Timing report](https://github.com/rohith-kumar-1819/rtl-sync-fifo/blob/main/reports/routed_timing.rpt)
 
-What happens when a full queue receives a read and a write on the same clock edge? This 16 × 8 FIFO returns the oldest byte and stores the incoming one. A self-checking testbench passed 1,070 cycles in Vivado Simulator.
+### [5-bit quantum ALU](https://github.com/rohith-kumar-1819/quantum-5bit-alu) · Python, Qiskit, Aer
 
-### [Pico reaction timer](https://github.com/rohith-kumar-1819/pico-reaction-timer) · MicroPython
+A 33-qubit circuit implements **15 operations** on two 5-bit inputs. All 15 Aer simulation examples passed. A separate verifier checked **30,720 basis-state combinations**, including subtraction with a borrow input.
 
-Press a button when the onboard LED lights up. The timer detects false starts and measures from the actual cue. The timing logic passes three host tests. Physical board testing is pending.
+[Circuit diagrams](https://github.com/rohith-kumar-1819/quantum-5bit-alu/tree/main/circuits) · [Simulation results](https://github.com/rohith-kumar-1819/quantum-5bit-alu/tree/main/results) · [Verification code](https://github.com/rohith-kumar-1819/quantum-5bit-alu/blob/main/verify.py)
 
-## Other ECE projects
+## More projects
 
-| Area | Project | What to try |
-| --- | --- | --- |
-| Digital design | [16-bit Verilog ALU](https://github.com/rohith-kumar-1819/ece-labs/tree/main/alu) | Compare signed overflow with unsigned carry in simulation. |
-| Digital communications | [BPSK receiver](https://github.com/rohith-kumar-1819/ece-labs/tree/main/bpsk) | Measure how bit errors change as signal energy increases. |
-| Electronics | [Resistor color code decoder](https://github.com/rohith-kumar-1819/resistor_decoder) | Decode a resistor and check its tolerance range in Streamlit. |
+| Project | What it demonstrates |
+| --- | --- |
+| [16-bit ALU](https://github.com/rohith-kumar-1819/ece-labs/tree/main/alu) | How signed overflow and unsigned carry differ across [11 Verilog test vectors](https://github.com/rohith-kumar-1819/ece-labs/blob/main/alu/results/waveform.png). |
+| [Pico reaction timer](https://github.com/rohith-kumar-1819/pico-reaction-timer) | MicroPython timing logic for randomized LED cues, false starts and timeouts, tested on a host computer. |
+| [BPSK receiver](https://github.com/rohith-kumar-1819/ece-labs/tree/main/bpsk) | How simulated bit error rates compare with theory over a Gaussian noise channel. |
+| [Resistor color code decoder](https://github.com/rohith-kumar-1819/resistor_decoder) | A Streamlit calculator that converts resistor bands into nominal resistance and tolerance limits. |
